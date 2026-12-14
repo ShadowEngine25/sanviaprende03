@@ -1,0 +1,13 @@
+{
+  "name": "sanvi-aprende-3-0",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Prototipo educativo de Educación para el Trabajo para secundaria en Perú.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs --check && node verify.mjs"
+  }
+}
